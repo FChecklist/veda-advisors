@@ -14,23 +14,20 @@ const OG_IMAGE = `${BASE_URL}/images/MAIN%20-%20Full%20Logo%20Veda%20full%20logo
 export const metadata: Metadata = {
   metadataBase: new URL(BASE_URL),
   title: {
-    default: "Veda Advisors — Stop Chasing Investors. Make Them Chase You.",
+    default: "Veda Advisors — B2B, KAM and Corporate Sales Consulting",
     template: "%s | Veda Advisors",
   },
   description:
-    "Rajat Sir (Rajat Rajkamal Agarwal) is a Startup Fundraising Advisor with 28 years of experience. BSCVI 3.0 — a proven 5-stage system. 400+ startups funded. Stage 0 is free.",
+    "Veda Advisors: B2B, key account management and corporate sales consulting by Rajat Agarwal. Stage 0 assessment is free.",
   keywords: [
-    "startup fundraising advisor",
-    "startup funding India",
-    "how to raise funds startup",
-    "investor pitch",
-    "BSCVI",
+    "B2B sales consulting",
+    "key account management",
+    "KAM consulting",
+    "corporate sales consulting",
     "Rajat Sir",
     "Rajat Rajkamal Agarwal",
     "Veda Advisors",
-    "startup advisor India",
-    "seed funding",
-    "angel investor",
+    "Rajat Agarwal",
   ],
   authors: [{ name: "Rajat Rajkamal Agarwal" }],
   creator: "Rajat Rajkamal Agarwal",
@@ -47,16 +44,16 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     siteName: "Veda Advisors",
-    title: "Stop Chasing Investors. Make Them Chase You. | Veda Advisors",
+    title: "Veda Advisors — B2B, KAM and Corporate Sales Consulting",
     description:
-      "Rajat Sir has helped 400+ startups raise funds using BSCVI 3.0 — a proven 5-stage advisory system. Stage 0 is free.",
+      "Veda Advisors: B2B, key account management and corporate sales consulting by Rajat Agarwal. Stage 0 assessment is free.",
     url: BASE_URL,
-    images: [{ url: OG_IMAGE, width: 1200, height: 630, alt: "Veda Advisors — Startup Fundraising Advisor" }],
+    images: [{ url: OG_IMAGE, width: 1200, height: 630, alt: "Veda Advisors — B2B, KAM and Corporate Sales Consulting" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Stop Chasing Investors. Make Them Chase You.",
-    description: "Rajat Sir has helped 400+ startups raise funds. Stage 0 Free Assessment.",
+    title: "Veda Advisors — B2B, KAM and Corporate Sales Consulting",
+    description: "Veda Advisors: B2B, key account management and corporate sales consulting by Rajat Agarwal.",
     images: [OG_IMAGE],
   },
   alternates: {

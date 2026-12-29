@@ -5,8 +5,8 @@ const darkGreen = '#0D2B1F'
 const midGreen = '#1B3A2D'
 
 export const metadata = {
-  title: 'Student Entrepreneurs — Startup Fundraising with Rajat Sir | Veda Advisors',
-  description: 'Your idea deserves funding. Here\'s how to make investors take you seriously. Rajat Sir works with student entrepreneurs. Stage 0 is free.',
+  title: 'Key Account and Sales Teams — KAM and Corporate Sales Consulting',
+  description: 'Key account management and corporate sales consulting for sales teams, by Rajat Agarwal. Stage 0 is free.',
 }
 
 export default function StudentsPage() {
@@ -25,15 +25,14 @@ export default function StudentsPage() {
       {/* Hero */}
       <section style={{ padding: '80px 24px 60px', maxWidth: '800px', margin: '0 auto' }}>
         <p style={{ color: gold, textTransform: 'uppercase', letterSpacing: '3px', fontSize: '12px', fontWeight: 700, marginBottom: '20px' }}>
-          For Student Entrepreneurs
+          For Key Account and Sales Teams
         </p>
         <h1 style={{ fontSize: 'clamp(32px, 5vw, 52px)', fontWeight: 900, lineHeight: 1.15, marginBottom: '24px' }}>
-          YOUR IDEA DESERVES FUNDING.<br />
-          <span style={{ color: gold }}>HERE&apos;S HOW TO MAKE<br />INVESTORS TAKE YOU SERIOUSLY.</span>
+          YOUR KEY ACCOUNTS CAN GROW.<br />
+          <span style={{ color: gold }}>HERE&apos;S HOW TO MAKE<br />BUYERS SEE YOU AS A PARTNER.</span>
         </h1>
         <p style={{ color: '#bbb', fontSize: '18px', lineHeight: 1.8, marginBottom: '32px', maxWidth: '620px' }}>
-          Being a student is not a disadvantage. Not knowing the system is.
-          Rajat Sir works with student entrepreneurs and teaches them the same system used by funded founders.
+          A big customer list is not the goal. Knowing how to manage the right accounts is. Rajat Sir consults on key account management and corporate sales.
         </p>
         <div style={{ display: 'flex', gap: '16px', flexWrap: 'wrap' }}>
           <Link href="/stage0" style={{ background: gold, color: darkGreen, padding: '16px 32px', borderRadius: '8px', fontWeight: 800, fontSize: '16px', textDecoration: 'none', textTransform: 'uppercase', letterSpacing: '1px' }}>
@@ -53,12 +52,12 @@ export default function StudentsPage() {
             The Truth
           </p>
           <h2 style={{ fontSize: '28px', fontWeight: 800, marginBottom: '40px' }}>
-            What Nobody Tells<br /><span style={{ color: gold }}>Student Entrepreneurs</span>
+            What Nobody Tells<br /><span style={{ color: gold }}>Sales Teams</span>
           </h2>
           {[
-            { myth: 'You need an MVP to raise funds', truth: 'You can raise funds without an MVP, without a product, without a market, without customers — if you know how to identify the right investor for your specific idea.' },
-            { myth: 'Investors don\'t take students seriously', truth: 'Investors fund conviction, clarity, and a system — not age. The problem is most students present ideas. Rajat Sir teaches you to present a deal.' },
-            { myth: 'You need connections first', truth: 'You are one or two connections away from the right investor. The problem is not access. The problem is you don\'t know how to approach them correctly.' },
+            { myth: 'More leads will solve the problem', truth: 'More leads do not help if they are the wrong companies. Start by identifying the right accounts for your specific offer.' },
+            { myth: 'The lowest price wins the deal', truth: 'Buyers look for confidence, clarity, and value — not only price. Present a solution to their problem, not a price list.' },
+            { myth: 'You need connections first', truth: 'You are often one or two connections away from the right decision maker. The problem is not only access. It is knowing how to approach them correctly.' },
           ].map((item, i) => (
             <div key={i} style={{ marginBottom: '32px', background: darkGreen, borderRadius: '10px', padding: '24px', border: `1px solid ${gold}1a` }}>
               <p style={{ color: '#ff6b6b', fontSize: '13px', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '1px', marginBottom: '8px' }}>
@@ -77,11 +76,10 @@ export default function StudentsPage() {
         <div style={{ display: 'flex', gap: '32px', flexWrap: 'wrap', alignItems: 'center' }}>
           <img src="/images/Image 4 - Rajat.png" alt="Rajat Sir" style={{ width: '160px', height: '160px', objectFit: 'cover', borderRadius: '50%', border: `3px solid ${gold}` }} />
           <div style={{ flex: 1, minWidth: '260px' }}>
-            <p style={{ color: gold, fontSize: '12px', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '2px', marginBottom: '8px' }}>Your Advisor</p>
+            <p style={{ color: gold, fontSize: '12px', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '2px', marginBottom: '8px' }}>Your Consultant</p>
             <h3 style={{ fontSize: '24px', fontWeight: 800, marginBottom: '12px' }}>Rajat Sir</h3>
             <p style={{ color: '#bbb', lineHeight: 1.8, fontSize: '15px' }}>
-              TEDx Speaker. 28 years of experience. 400+ startups funded. 600+ founders mentored.
-              He has raised funds for over two dozen of his own ventures — and now teaches founders to do the same.
+              TEDx Speaker. 28 years of experience. 150,000+ professionals trained. 1,000+ sessions delivered.
             </p>
             <p style={{ color: gold, fontStyle: 'italic', marginTop: '16px', fontSize: '15px', lineHeight: 1.7 }}>
               &ldquo;I am 50 years old with 28 years of experience. I am the anchor where you confide your fears and discuss your options.&rdquo;
@@ -99,7 +97,7 @@ export default function StudentsPage() {
           </h2>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: '24px' }}>
             {[
-              { step: '1', title: 'Fill Stage 0', body: '7 questions about your idea and where you are. Takes 10 minutes. Completely free.' },
+              { step: '1', title: 'Fill Stage 0', body: '7 questions about your sales and where you are. Takes 10 minutes. Completely free.' },
               { step: '2', title: 'Get Rajat Sir\'s Email', body: 'He reads your answers personally and emails you an observation within 24 hours.' },
               { step: '3', title: 'Book Your Session', body: 'A free conversation. No commitment. Just Rajat Sir understanding your specific situation.' },
             ].map(s => (
@@ -119,7 +117,7 @@ export default function StudentsPage() {
           Start Now.<br /><span style={{ color: gold }}>It&apos;s Free.</span>
         </h2>
         <p style={{ color: '#888', marginBottom: '32px', fontSize: '16px', maxWidth: '400px', margin: '0 auto 32px' }}>
-          The only thing between you and your first investor conversation is Stage 0.
+          The first step towards a better account plan is Stage 0.
         </p>
         <Link href="/stage0" style={{ display: 'inline-block', background: gold, color: darkGreen, padding: '18px 48px', borderRadius: '8px', fontWeight: 800, fontSize: '17px', textDecoration: 'none', textTransform: 'uppercase', letterSpacing: '1px' }}>
           Begin Stage 0 — Free →

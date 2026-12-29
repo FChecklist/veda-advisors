@@ -5,8 +5,8 @@ const darkGreen = '#0D2B1F'
 const midGreen = '#1B3A2D'
 
 export const metadata = {
-  title: 'Startup Founders — Raise Funds with Rajat Sir | Veda Advisors',
-  description: 'You\'ve been pitching. Nothing has moved. Let\'s fix that. Rajat Sir\'s BSCVI 3.0 system has helped 400+ founders raise funds. Stage 0 is free.',
+  title: 'Business Owners and Sales Leaders — B2B Sales Consulting',
+  description: 'B2B, key account management and corporate sales consulting for business owners and sales leaders, by Rajat Agarwal. Stage 0 is free.',
 }
 
 export default function FoundersPage() {
@@ -25,15 +25,15 @@ export default function FoundersPage() {
       {/* Hero */}
       <section style={{ padding: '80px 24px 60px', maxWidth: '800px', margin: '0 auto' }}>
         <p style={{ color: gold, textTransform: 'uppercase', letterSpacing: '3px', fontSize: '12px', fontWeight: 700, marginBottom: '20px' }}>
-          For Startup Founders
+          For Business Owners and Sales Leaders
         </p>
         <h1 style={{ fontSize: 'clamp(32px, 5vw, 52px)', fontWeight: 900, lineHeight: 1.15, marginBottom: '24px' }}>
-          YOU&apos;VE BEEN PITCHING.<br />
+          YOU&apos;VE BEEN SELLING.<br />
           <span style={{ color: gold }}>NOTHING HAS MOVED.<br />LET&apos;S FIX THAT.</span>
         </h1>
         <p style={{ color: '#bbb', fontSize: '18px', lineHeight: 1.8, marginBottom: '32px', maxWidth: '600px' }}>
-          The problem is not your startup. The problem is the system — or the absence of one.
-          Rajat Sir has helped 400+ founders raise funds using BSCVI 3.0.
+          The problem is not your product. The problem is the system — or the absence of one.
+          Rajat Sir consults on B2B, key account management and corporate sales.
         </p>
         <div style={{ display: 'flex', gap: '16px', flexWrap: 'wrap' }}>
           <Link href="/stage0" style={{ background: gold, color: darkGreen, padding: '16px 32px', borderRadius: '8px', fontWeight: 800, fontSize: '16px', textDecoration: 'none', textTransform: 'uppercase', letterSpacing: '1px' }}>
@@ -53,14 +53,14 @@ export default function FoundersPage() {
             The Real Reason
           </p>
           <h2 style={{ fontSize: '28px', fontWeight: 800, marginBottom: '40px' }}>
-            Why Startups Don&apos;t Raise Funds<br />
-            <span style={{ color: gold }}>(And It&apos;s Not Your Pitch Deck)</span>
+            Why Corporate Deals Don&apos;t Close<br />
+            <span style={{ color: gold }}>(And It&apos;s Not Your Presentation)</span>
           </h2>
           {[
-            { num: '01', title: 'Wrong Investors', body: 'Not every investor is your investor. Most founders approach investors who will never fund their type of business — no matter how good the pitch.' },
-            { num: '02', title: 'Wrong Approach', body: 'You are missing the critical point: why does THIS specific investor need YOU? Not your startup. You.' },
-            { num: '03', title: 'No Godfather Offer', body: 'No closing strategy. You get interest from an investor and then panic. There is no offer structure, no negotiation playbook.' },
-            { num: '04', title: 'Weak Documentation', body: 'The real weakness is not the pitch deck. It is the legal documents, term sheets, and deal structure. Rajat Sir covers all of this.' },
+            { num: '01', title: 'Wrong Accounts', body: 'Not every company is your customer. Many sellers approach accounts that will never buy their type of offer — no matter how good the pitch.' },
+            { num: '02', title: 'Wrong Approach', body: 'You are missing the critical point: why does THIS specific account need YOU? Not just your product. You.' },
+            { num: '03', title: 'No Godfather Offer', body: 'No closing strategy. You get interest from a buyer and then lose momentum. There is no offer structure, no negotiation playbook.' },
+            { num: '04', title: 'Neglected Key Accounts', body: 'The first order is won and then nobody owns the relationship. Key account management keeps it growing.' },
           ].map(item => (
             <div key={item.num} style={{ display: 'flex', gap: '20px', marginBottom: '32px', alignItems: 'flex-start' }}>
               <span style={{ color: gold, fontSize: '32px', fontWeight: 900, opacity: 0.4, minWidth: '48px', lineHeight: 1 }}>{item.num}</span>
@@ -76,14 +76,14 @@ export default function FoundersPage() {
       {/* BSCVI system */}
       <section style={{ padding: '60px 24px', maxWidth: '800px', margin: '0 auto' }}>
         <p style={{ color: gold, textTransform: 'uppercase', letterSpacing: '3px', fontSize: '12px', fontWeight: 700, marginBottom: '12px' }}>The System</p>
-        <h2 style={{ fontSize: '28px', fontWeight: 800, marginBottom: '40px' }}>BSCVI 3.0 — <span style={{ color: gold }}>5 Stages to a Funded Startup</span></h2>
+        <h2 style={{ fontSize: '28px', fontWeight: 800, marginBottom: '40px' }}>Stage by Stage — <span style={{ color: gold }}>From Readiness to Account Growth</span></h2>
         {[
-          { stage: '0', name: 'READINESS', desc: 'Free. Rajat Sir reviews your startup and tells you where you stand.', free: true },
-          { stage: '1', name: 'IDENTIFY', desc: '10 investors who can actually fund your specific business.' },
-          { stage: '2', name: 'APPROACH', desc: 'A personalised approach story for each of the 10 investors.' },
-          { stage: '3', name: 'OFFER', desc: 'The Godfather Offer — structured for each interested investor.' },
-          { stage: '4', name: 'CLOSE', desc: 'Documentation, term sheets, negotiation support, deal closure.' },
-          { stage: '5', name: 'SUSTAIN', desc: 'Post-closure structuring and next round scouting.' },
+          { stage: '0', name: 'READINESS', desc: 'Free. Rajat Sir reviews your sales situation and tells you where you stand.', free: true },
+          { stage: '1', name: 'IDENTIFY', desc: 'The accounts that fit your specific business.' },
+          { stage: '2', name: 'APPROACH', desc: 'A personalised approach story for each target account.' },
+          { stage: '3', name: 'OFFER', desc: 'The Godfather Offer — structured for each interested account.' },
+          { stage: '4', name: 'CLOSE', desc: 'Proposals, negotiation support, deal closure.' },
+          { stage: '5', name: 'SUSTAIN', desc: 'Key account management and the next opportunity.' },
         ].map(s => (
           <div key={s.stage} style={{ display: 'flex', gap: '16px', marginBottom: '16px', alignItems: 'flex-start', background: midGreen, borderRadius: '10px', padding: '16px 20px', border: `1px solid ${gold}${s.free ? '66' : '1a'}` }}>
             <span style={{ background: s.free ? gold : '#2a4a35', color: s.free ? darkGreen : gold, fontWeight: 900, fontSize: '14px', padding: '4px 10px', borderRadius: '6px', minWidth: '36px', textAlign: 'center', flexShrink: 0 }}>S{s.stage}</span>
