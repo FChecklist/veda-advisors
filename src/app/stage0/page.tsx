@@ -6,13 +6,13 @@ const SUPABASE_URL = 'https://pcrjmlpuqsbocqfwoxod.supabase.co'
 const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InBjcmptbHB1cXNib2NxZndveG9kIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODIzMTkxNTAsImV4cCI6MjA5Nzg5NTE1MH0.nH-nltFt8M3nJG_clP9Zw3_FsXtn-8mKrFeqdE414oU'
 
 const questions = [
-  { id: 'q1', label: 'What is your startup called — and what problem does it solve?' },
-  { id: 'q2', label: 'Where are you right now?', type: 'select', options: ['Just an idea', 'Building MVP', 'Early revenue', 'Consistent revenue'] },
-  { id: 'q3', label: 'Have you approached any investors yet?', type: 'select', options: ['No, not yet', 'Yes, but no results', 'Yes, got some interest', 'Yes, in active conversations'] },
-  { id: 'q4', label: 'What is the one thing that worries you most about raising funds?' },
-  { id: 'q5', label: 'How urgently do you need funding?', type: 'select', options: ['Exploring, no rush', 'Within 6 months', 'Within 3 months', 'Urgent — within 30 days'] },
-  { id: 'q6', label: 'How much are you looking to raise — and what will you use it for?' },
-  { id: 'q7', label: 'On a scale of 1–10, how ready is your startup to approach investors right now? And why?' },
+  { id: 'q1', label: 'What is your company called — and what do you sell to other businesses?' },
+  { id: 'q2', label: 'Where are you right now?', type: 'select', options: ['No corporate customers yet', 'A few corporate customers', 'Several key accounts', 'Large key account portfolio'] },
+  { id: 'q3', label: 'Have you approached your target accounts yet?', type: 'select', options: ['No, not yet', 'Yes, but no results', 'Yes, got some interest', 'Yes, in active conversations'] },
+  { id: 'q4', label: 'What is the one thing that worries you most about your sales?' },
+  { id: 'q5', label: 'How urgently do you need help?', type: 'select', options: ['Exploring, no rush', 'Within 6 months', 'Within 3 months', 'Urgent — within 30 days'] },
+  { id: 'q6', label: 'What sales growth are you looking for — and from which kind of accounts?' },
+  { id: 'q7', label: 'On a scale of 1–10, how ready is your team to win and grow key accounts right now? And why?' },
 ]
 
 export default function Stage0Page() {
@@ -173,12 +173,12 @@ export default function Stage0Page() {
             </p>
             <div style={{ background: midGreen, border: `1px solid ${gold}33`, borderRadius: '12px', padding: '20px 24px', marginBottom: '32px' }}>
               {[
-                'Startup called — and what problem it solves',
-                'Where you are right now (idea / building / revenue)',
-                'Whether you have approached investors',
-                'Your biggest fear about fundraising',
-                'How urgently you need funding',
-                'How much you are raising — and what for',
+                'Your company — and what you sell to businesses',
+                'Where you are right now (your corporate customers)',
+                'Whether you have approached your target accounts',
+                'Your biggest worry about sales',
+                'How urgently you need help',
+                'The sales growth you want — and from whom',
                 'Your honest readiness score out of 10',
               ].map((q, i) => (
                 <div key={i} style={{ display: 'flex', gap: '12px', marginBottom: i < 6 ? '12px' : 0, alignItems: 'flex-start' }}>
